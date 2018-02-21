@@ -4,5 +4,8 @@ My task is to use this term and optimize my blog in such a manner that it gets l
 
 In future, I will also discuss various methodologies used for improving the ranking of the blogs.
 
+For more information :- https://kbeznakparmatonic949116693.wordpress.com/blog/
+
+
 Till then Njoy!
 
